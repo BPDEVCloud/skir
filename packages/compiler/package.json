@@ -57,7 +57,7 @@
     "lint:fix": "eslint \"src/**/*.ts\" --fix"
   },
   "dependencies": {
-    "glob": "^13.0.6",
+    "glob": "^15.0.14",
     "skir-internal": "^0.2.24",
     "watcher": "^2.3.1",
     "yaml": "^2.7.1",
