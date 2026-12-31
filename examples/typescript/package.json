@@ -34,18 +34,18 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "^20.19.39",
     "buckwheat": "^1.1.2",
-    "esbuild": "^0.27.2",
+    "esbuild": "^0.28.2",
     "mocha": "^11.7.5",
     "prettier": "^3.2.4",
     "prettier-plugin-organize-imports": "^4.2.0",
     "skir": "^1.2.47",
     "ts-node": "^10.9.2",
-    "tsx": "^4.21.0",
+    "tsx": "^4.23.18",
     "typescript": "^5.3.3"
   },
   "overrides": {
     "diff": "^8.0.3",
     "minimatch": "^10.2.2",
-    "serialize-javascript": "^7.0.4"
+    "serialize-javascript": "^7.1.7"
   }
 }

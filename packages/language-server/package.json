@@ -29,7 +29,7 @@
     "format:check": "prettier --check \"src/**/*.ts\""
   },
   "dependencies": {
-    "glob": "^11.0.0",
+    "glob": "^15.0.14",
     "skir": "^1.3.0",
     "skir-internal": "^0.2.24",
     "vscode-languageserver": "^9.0.1",
